@@ -1,0 +1,286 @@
+/* King Ocean Adventure Final Project */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #06344d;
+    background: #dff7ff url("../img/ocean-bg.jpg") center top fixed no-repeat;
+    background-size: cover;
+}
+
+#wrapper {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: rgba(245, 253, 255, 0.96);
+    border-left: 5px solid #0077b6;
+    border-right: 5px solid #0077b6;
+    min-height: 100vh;
+}
+
+header {
+    padding: 24px;
+    text-align: center;
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.7rem;
+    text-shadow: 2px 2px 4px #003049;
+}
+
+header p {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+}
+
+nav {
+    background-color: #023e8a;
+    border-bottom: 4px solid #90e0ef;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 18px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #00b4d8;
+    color: #00263b;
+}
+
+main {
+    padding: 22px;
+}
+
+.hero img,
+.card img,
+.feature-img {
+    max-width: 100%;
+    height: auto;
+    border: 4px solid #0077b6;
+    border-radius: 14px;
+    display: block;
+}
+
+.hero {
+    margin-bottom: 22px;
+}
+
+section {
+    background-color: #ffffff;
+    margin-bottom: 22px;
+    padding: 18px;
+    border: 2px solid #caf0f8;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0, 80, 120, 0.12);
+}
+
+h2,
+h3 {
+    color: #005f8f;
+    border-bottom: 3px solid #90e0ef;
+    padding-bottom: 8px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background-color: #f0fbff;
+    border: 2px solid #ade8f4;
+    border-radius: 14px;
+    padding: 14px;
+}
+
+.card:hover {
+    transform: scale(1.01);
+    transition: transform 0.2s ease-in-out;
+}
+
+.fact-box {
+    background-color: #e0f7ff;
+    border-left: 6px solid #0077b6;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+button,
+input[type="submit"],
+input[type="reset"] {
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 15px;
+    cursor: pointer;
+    margin: 6px 6px 6px 0;
+    font-weight: bold;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #023e8a;
+}
+
+.hidden {
+    display: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+caption {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #005f8f;
+}
+
+th,
+td {
+    border: 1px solid #90e0ef;
+    padding: 12px;
+    text-align: left;
+}
+
+thead {
+    background-color: #0077b6;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #e9fbff;
+}
+
+tfoot {
+    background-color: #caf0f8;
+    font-weight: bold;
+}
+
+fieldset {
+    border: 2px solid #90e0ef;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 18px;
+}
+
+legend {
+    font-weight: bold;
+    color: #005f8f;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    max-width: 450px;
+    padding: 9px;
+    margin-top: 5px;
+    border: 1px solid #7cb8c8;
+    border-radius: 6px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+footer {
+    text-align: center;
+    background-color: #023e8a;
+    color: white;
+    padding: 18px;
+}
+
+footer a {
+    color: #caf0f8;
+}
+
+@media screen and (max-width: 700px) {
+    #wrapper {
+        width: 100%;
+        border: none;
+    }
+
+    nav li {
+        display: block;
+    }
+
+    nav a {
+        display: block;
+        border-top: 1px solid #90e0ef;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    #wrapper {
+        width: 100%;
+        border: none;
+        background: white;
+    }
+
+    nav,
+    button,
+    .back-top {
+        display: none;
+    }
+
+    section {
+        box-shadow: none;
+        border: 1px solid black;
+    }
+
+    a {
+        color: black;
+    }
+}

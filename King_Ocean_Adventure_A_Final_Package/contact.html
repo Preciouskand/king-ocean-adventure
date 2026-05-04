@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>King Ocean Adventure | Contact</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="top"></div>
+<div id="wrapper">
+<header>
+<h1>King Ocean Adventure</h1>
+<p>A fun ocean animal learning website for kids and families.</p>
+</header>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="animals.html">Animals</a></li>
+<li><a href="facts.html">Facts</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="sources.html">Sources</a></li>
+</ul>
+</nav>
+<main>
+<h2>Contact</h2>
+
+<section>
+<p>Use this form to send a message or ask a question about the ocean animal website.</p>
+<form id="contactForm" action="#" method="post">
+<fieldset>
+<legend>Contact Information</legend>
+
+<p>
+<label for="name">Name:</label><br>
+<input type="text" id="name" name="name" required>
+</p>
+
+<p>
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="email" required>
+</p>
+
+<p>
+<label for="topic">Topic:</label><br>
+<select id="topic" name="topic" required>
+<option value="">Choose one</option>
+<option value="animals">Ocean Animals</option>
+<option value="website">Website Question</option>
+<option value="other">Other</option>
+</select>
+</p>
+
+<p>
+<label for="message">Message:</label><br>
+<textarea id="message" name="message" rows="5" required></textarea>
+</p>
+
+<p>
+<input type="checkbox" id="updates" name="updates">
+<label for="updates">I would like ocean learning updates.</label>
+</p>
+</fieldset>
+
+<input type="submit" value="Send Message">
+<input type="reset" value="Clear">
+</form>
+<p id="formMessage" class="fact-box"></p>
+</section>
+
+</main>
+<footer>
+<p>&copy; 2026 King Ocean Adventure | Final Web Design Project</p>
+<p><a class="back-top" href="#top">Back to Top</a></p>
+</footer>
+<script src="js/script.js"></script>
+</div>
+</body>
+</html>
